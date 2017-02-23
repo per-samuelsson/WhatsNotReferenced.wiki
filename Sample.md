@@ -1,4 +1,3 @@
-# Sample
 Running without any parameters, its possible to see what tables and columns are not referenced:
 
 `
